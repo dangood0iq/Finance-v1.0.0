@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#141218">
+<meta name="description" content="Офлайн-трекер доходов, расходов и бюджета.">
+<title>Dangood Finance</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand"><span class="logo" data-icon="logo"></span><div>dangood<span class="accent">.</span><small>Финансы</small></div></div>
+    <nav aria-label="Разделы">
+      <button data-view="overview" class="current" aria-current="page"><span data-icon="grid"></span>Обзор</button>
+      <button data-view="operations"><span data-icon="swap"></span>Операции</button>
+      <button data-view="budget"><span data-icon="wallet"></span>Бюджет</button>
+    </nav>
+    <div class="sidebar-bottom"><button id="settings" class="settings"><span data-icon="settings"></span>Данные и настройки</button><div class="profile"><span class="avatar">D</span><div><b>Мои финансы</b><small>Локальный профиль</small></div></div></div>
+  </aside>
+  <main>
+    <header class="page-head"><div><div class="breadcrumb"><span data-icon="wallet"></span> Личные финансы</div><h1 id="page-title">Обзор</h1><p id="page-description">Доходы, расходы и остаток за месяц.</p></div><button class="primary" id="add"><span data-icon="plus"></span> Добавить операцию</button></header>
+    <div class="toolbar"><div class="month-control"><button class="icon-btn" id="prev" aria-label="Предыдущий месяц"><span data-icon="left"></span></button><button id="period" class="period" title="Выбрать месяц"><span data-icon="calendar"></span><span id="month-label"></span></button><button class="icon-btn" id="next" aria-label="Следующий месяц"><span data-icon="right"></span></button></div><button id="mode" class="mode"></button></div>
+    <div id="view"></div>
+  </main>
+</div>
+<dialog id="dialog"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

@@ -1,0 +1,31 @@
+{
+  "name": "dangood-finance",
+  "version": "1.0.0",
+  "description": "Офлайн-трекер финансов",
+  "private": true,
+  "main": "main.cjs",
+  "scripts": {
+    "start": "node build.mjs && electron .",
+    "build:win": "node build.mjs && electron-builder --win portable --x64 --publish never"
+  },
+  "devDependencies": {
+    "electron": "42.11.18",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "app.dangood.finance",
+    "productName": "Dangood Finance",
+    "artifactName": "Dangood-Finance-Windows-x64.exe",
+    "directories": {"output": "release"},
+    "files": ["main.cjs", "preload.cjs", "renderer/index.html", "package.json"],
+    "electronLanguages": ["en-US", "ru"],
+    "win": {
+      "target": "portable",
+      "signAndEditExecutable": false
+    },
+    "portable": {
+      "requestExecutionLevel": "user",
+      "unpackDirName": true
+    }
+  }
+}

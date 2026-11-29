@@ -1,0 +1,14 @@
+node_modules/
+renderer/
+release/
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.log
+finance.json
+finance.json.tmp
+dangood-finance-????-??-??.json
+finance-*.csv
