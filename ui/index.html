@@ -12,17 +12,17 @@
 <body>
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><span class="logo" data-icon="logo"></span><div>dangood<span class="accent">.</span><small>Финансы</small></div></div>
-    <nav aria-label="Разделы">
-      <button data-view="overview" class="current" aria-current="page"><span data-icon="grid"></span>Обзор</button>
-      <button data-view="operations"><span data-icon="swap"></span>Операции</button>
-      <button data-view="budget"><span data-icon="wallet"></span>Бюджет</button>
+    <div class="brand"><span class="logo" data-icon="logo"></span><div>dangood<span class="accent">.</span><small data-i18n="Финансы">Финансы</small></div></div>
+    <nav aria-label="Разделы" data-i18n-label="Разделы">
+      <button data-view="overview" class="current" aria-current="page"><span data-icon="grid"></span><span data-i18n="Обзор">Обзор</span></button>
+      <button data-view="operations"><span data-icon="swap"></span><span data-i18n="Операции">Операции</span></button>
+      <button data-view="budget"><span data-icon="wallet"></span><span data-i18n="Бюджет">Бюджет</span></button>
     </nav>
-    <div class="sidebar-bottom"><button id="settings" class="settings"><span data-icon="settings"></span>Данные и настройки</button><div class="profile"><span class="avatar">D</span><div><b>Мои финансы</b><small>Локальный профиль</small></div></div></div>
+    <div class="sidebar-bottom"><button id="settings" class="settings"><span data-icon="settings"></span><span data-i18n="Данные и настройки">Данные и настройки</span></button><div class="profile"><span class="avatar">D</span><div><b data-i18n="Мои финансы">Мои финансы</b><small data-i18n="Локальный профиль">Локальный профиль</small></div></div></div>
   </aside>
   <main>
-    <header class="page-head"><div><div class="breadcrumb"><span data-icon="wallet"></span> Личные финансы</div><h1 id="page-title">Обзор</h1><p id="page-description">Доходы, расходы и остаток за месяц.</p></div><button class="primary" id="add"><span data-icon="plus"></span> Добавить операцию</button></header>
-    <div class="toolbar"><div class="month-control"><button class="icon-btn" id="prev" aria-label="Предыдущий месяц"><span data-icon="left"></span></button><button id="period" class="period" title="Выбрать месяц"><span data-icon="calendar"></span><span id="month-label"></span></button><button class="icon-btn" id="next" aria-label="Следующий месяц"><span data-icon="right"></span></button></div><button id="mode" class="mode"></button></div>
+    <header class="page-head"><div><div class="breadcrumb"><span data-icon="wallet"></span><span data-i18n="Личные финансы">Личные финансы</span></div><h1 id="page-title">Обзор</h1><p id="page-description">Доходы, расходы и остаток за месяц.</p></div><button class="primary" id="add"><span data-icon="plus"></span><span data-i18n="Добавить операцию">Добавить операцию</span></button></header>
+    <div class="toolbar"><div class="month-control"><button class="icon-btn" id="prev" aria-label="Предыдущий месяц" data-i18n-label="Предыдущий месяц"><span data-icon="left"></span></button><button id="period" class="period" title="Выбрать месяц"><span data-icon="calendar"></span><span id="month-label"></span></button><button class="icon-btn" id="next" aria-label="Следующий месяц" data-i18n-label="Следующий месяц"><span data-icon="right"></span></button></div><div class="toolbar-actions"><select id="language" aria-label="Язык интерфейса" data-i18n-label="Язык интерфейса"><option value="ru">RU</option><option value="en">EN</option></select><button id="mode" class="mode"></button></div></div>
     <div id="view"></div>
   </main>
 </div>
